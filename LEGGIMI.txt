@@ -1,4 +1,4 @@
-IL MIO CUCCIOLO - v1.6
+IL MIO CUCCIOLO - v1.7
 Un gioco creato da Alberto e Alessandro Seminerio
 
 COSA C'È QUI DENTRO
@@ -17,12 +17,15 @@ Dal titolo: "I MIEI CUCCIOLI" per sceglierne uno o cancellarlo; "NUOVO CUCCIOLO"
 Dopo i 10 bisogna cancellarne uno per adottarne un altro.
 I salvataggi stanno sul telefono/browser di chi gioca.
 
-LA SALA GIOCHI
-Il gioco è pensato per stare nella sala giochi di Ale. Nel file index.html c'è una riga
-    const SALA_URL='';
-Quando la sala giochi ha il suo indirizzo, scrivilo tra gli apici: comparirà in automatico il pulsante
-"Prova anche gli altri giochi" (nella schermata del titolo e nelle impostazioni). Finché è vuoto, il pulsante non si vede.
-(Se preferisci, dimmi l'indirizzo e lo inserisco io.)
+LA SALA GIOCHI (v1.7)
+Nella schermata del titolo e nelle impostazioni c'è il pulsante rosso "ENTRA NELLA SALA GIOCHI",
+che porta a https://salagiochi.ilcaponequiz.win/ (indirizzo scritto nella riga SALA_URL).
+I crediti ora dicono: "Un gioco di Alberto Seminerio, commissionato da Alessandro e Giorgia Seminerio (i miei figli)".
+
+STATISTICHE (v1.7)
+Il gioco conta visite e partite (non il nome del cucciolo) nelle statistiche comuni della sala giochi:
+salagiochi.ilcaponequiz.win/?stats (PIN capone). Prima di pubblicare, metti online le nuove regole Firebase
+(file regole-firebase-nuove.json). Non conta in locale, con ?prova e per i motori di ricerca.
 
 LE RAZZE
 Beagle, Carlino, Dogue de Bordeaux, Golden Retriever, Corgi, Bassotto, Barboncino, Bulldog inglese,
